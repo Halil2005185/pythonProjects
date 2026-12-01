@@ -18,7 +18,7 @@ for number in numbers:
     if number < minimum:
         minimum = number
 
-print("The numbers entered are:", numbers)
+print("The numbers entered are:", numbers)  
 print("The sum is:", total)
 print("The average is:", total / runTimeNumber)
 print("The maximum is:", maximum)
