@@ -1,7 +1,21 @@
-class Company:
-    class Employee:
-        print("This is the first class")
+class Employee:
+    def __init__(self, name , position):
+        self.name = name
+        self.position = position
 
-class Nonprofit:
-    class Employee:
-        print("This is the second class")
+    def get_info(self):
+        return f"{self.name} = {self.position}"    
+
+    @staticmethod
+    def is_valid_position(position):
+        valid_positions = ["Manager", "Developer", "Designer"]
+        return position in valid_positions
+
+employee1 = Employee("Halil", "Manager")
+employee2 = Employee("Ahmet", "Developer")
+employee3 = Employee("Mehmet", "Designer")
+
+print(Employee.is_valid_position("Manager")) 
+print(employee1.get_info())
+print(employee2.get_info())
+print(employee3.get_info())
